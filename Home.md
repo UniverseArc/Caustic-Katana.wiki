@@ -6,3 +6,4 @@
 
 # Страницы в вики
 * GitFlow: https://github.com/UniverseArc/Caustic-Katana/wiki/Gitflow
+* Css переменные: https://github.com/UniverseArc/Caustic-Katana/wiki/Css-%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5
