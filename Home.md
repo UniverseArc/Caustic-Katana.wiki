@@ -1,3 +1,6 @@
+
+![image](https://github.com/UniverseArc/Caustic-Katana/assets/93486544/91db931e-2971-4b6f-9483-346a14a32df5)
+
 # Важные ссылки
 
 * Figma: [KATANAIMU_MRKTPLC (Copy)](https://www.figma.com/design/zf55TcIImCXssa5UCqLRlC/KATANAIMU_MRKTPLC-(Copy)?node-id=1214-2&t=LT1EjkYN1dcboUcl-0)
